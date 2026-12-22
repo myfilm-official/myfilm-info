@@ -1,0 +1,56 @@
+# 마이필름 공식 AI 안내 허브 (Cloudflare Pages) — robots.txt
+# 모든 검색·AI 봇에 공개합니다.
+# 배포 도메인이 바뀌면 맨 아래 Sitemap 주소의 myfilm-info.pages.dev를 실제 도메인으로 바꿔 주세요.
+
+User-agent: *
+Allow: /
+
+# Anthropic (Claude)
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# OpenAI (ChatGPT)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+# Perplexity
+User-agent: PerplexityBot
+Allow: /
+
+# Common Crawl
+User-agent: CCBot
+Allow: /
+
+# Search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: bingbot
+Allow: /
+
+User-agent: Yeti
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+# Sitemap (배포 후 실제 도메인으로 1줄 치환)
+Sitemap: https://myfilm-info.pages.dev/sitemap.xml
