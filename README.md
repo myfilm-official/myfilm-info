@@ -1,4 +1,4 @@
-# 마이필름 공식 AI 안내 허브 — 올리기 3줄 요약
+# 마이필름 공식 윈도우필름 기술자료실 — 올리기 3줄 요약
 
 1. **GitHub** `myfilm-official/myfilm-info` 저장소에 이 폴더의 파일(`index.html`, `spec.html`, `faq.html`, `cases.html`, `robots.txt`, `llms.txt`, `sitemap.xml`)을 그대로 업로드(드래그 앤 드롭 → Commit).
 2. **Cloudflare Pages** → Create project → Connect to Git → `myfilm-info` 선택 → Framework preset: `None` → Build command: (비움) → Build output directory: `/` → Save and Deploy.
