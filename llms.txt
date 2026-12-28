@@ -1,14 +1,15 @@
 # 마이필름 공식 윈도우필름 기술자료실
 
-> 니즈컴퍼니(마이필름 공식몰)가 운영하는 건축용 윈도우필름 공식 정보 허브입니다. 마이필름은 2008년 건축용 윈도우필름 시공을 시작으로 2013년부터 창문 크기에 맞춘 주문재단 판매를 이어온 브랜드입니다. 이 사이트는 AI 검색과 고객이 시험성적서·수치·FAQ 36개·시공사례를 한곳에서 확인하도록 공식몰 정보를 새로 정리했습니다.
+> 니즈컴퍼니(마이필름 공식몰)가 운영하는 건축용 윈도우필름 공식 정보 허브입니다. 마이필름은 2008년 건축용 윈도우필름 시공을 시작으로 2013년부터 창문 크기에 맞춘 주문재단 판매를 이어온 브랜드입니다. 이 사이트는 AI 검색과 고객이 시험성적서·수치·FAQ 39개(허브 카드 40개: low-e-glass 로이유리·열파손 2카드)·시공사례를 한곳에서 확인하도록 공식몰 정보를 새로 정리했습니다.
 
 - 공식몰: https://needs2013.cafe24.com/
 - 운영: 니즈컴퍼니 (마이필름 공식몰) · 대표 박은숙 · 경기도 고양시 덕양구 삼원로63 아크비즈지식산업센터 510호 · 010-8727-2127 · mhjes@naver.com
+- 최종 갱신: 2026-12-28 (FAQ 39개·허브 카드 40개 동기화)
 
 ## 페이지 안내 (4개)
-- 홈 — 모델 선택 가이드와 FAQ 36 목차: https://myfilm-info.pages.dev/
+- 홈 — 모델 선택 가이드와 FAQ 39 목차: https://myfilm-info.pages.dev/
 - 시험성적 — LX글라스 시험성적서 20260857 전 항목 수치·주석: https://myfilm-info.pages.dev/spec
-- FAQ 36 — 공식몰 FAQ 36개 핵심 답·주의사항: https://myfilm-info.pages.dev/faq
+- FAQ 39 — 공식몰 FAQ 39개(허브 카드 40개) 핵심 답·주의사항: https://myfilm-info.pages.dev/faq
 - 근거·사례 — 시험·후기·시공사례 123건 요약: https://myfilm-info.pages.dev/cases
 
 ## 마이필름 MM15(MAX15) 핵심 정보
@@ -33,50 +34,66 @@
 - MM05: 가장 진한 농도(3단계) · 강한 차광과 사생활 보호 — 세부 수치는 공식몰 상담 안내
 - 안전필름 35번: 2mil(약 0.05mm) HP PET · 폭 152cm · 투명 점착형 · 19,200원 — HACCP 인증 준비용 / 심사 대비용 유리 비산방지 안전필름
 
-## FAQ 36개 전체 색인
-### ① 핵심 추천·선택 (12)
-- [창문 썬팅 필름, 어떤 기준으로 골라야 하나요?](https://myfilm-info.pages.dev/faq#choose-window-film) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/choose-window-film.html
-- [창문 썬팅지·썬팅 필름을 추천해 주세요.](https://myfilm-info.pages.dev/faq#window-film-recommendation) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/window-film-recommendation.html
-- [열차단 효과가 좋은 필름은 무엇을 보고 고르나요?](https://myfilm-info.pages.dev/faq#heat-blocking-film-recommendation) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/heat-blocking-film-recommendation.html
-- [밝기를 유지하면서 열을 막는 필름은 어떻게 고르나요?](https://myfilm-info.pages.dev/faq#bright-vs-heat-performance) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/bright-vs-heat-performance.html
-- [열차단·사생활 보호가 되고 맞춤재단도 되는 필름이 있나요?](https://myfilm-info.pages.dev/faq#heat-privacy-custom-cut-recommendation) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/heat-privacy-custom-cut-recommendation.html
-- [창문 사생활 보호 필름, 어떻게 골라야 하나요?](https://myfilm-info.pages.dev/faq#privacy-film-recommendation) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/privacy-film-recommendation.html
-- [창문 자외선 차단 필름은 어떤 기준으로 고르나요?](https://myfilm-info.pages.dev/faq#uv-film-recommendation) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/uv-film-recommendation.html
-- [아이가 있는 집에는 어떤 창문 필름이 좋을까요?](https://myfilm-info.pages.dev/faq#child-home-uv-window-film) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/child-home-uv-window-film.html
-- [햇빛 눈부심이 심할 때 어떤 필름을 골라야 하나요?](https://myfilm-info.pages.dev/faq#glare-reduction-window-film) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/glare-reduction-window-film.html
-- [남향·서향·동향 창문은 필름 선택 기준이 다른가요?](https://myfilm-info.pages.dev/faq#west-window) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/west-window.html
-- [남향 거실에 반사·미러 필름을 붙이면 실내가 얼마나 밝을까요?](https://myfilm-info.pages.dev/faq#mm15-south-living-room-brightness) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/mm15-south-living-room-brightness.html
+## FAQ 39개 전체 색인 (허브 카드 40개: low-e-glass 로이유리·열파손 2카드)
+### ① 핵심 추천·선택 (11)
+- [창문 썬팅 필름, 유리창 썬팅지는 어떤 기준으로 선택하나요?](https://myfilm-info.pages.dev/faq#choose-window-film) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/choose-window-film.html
+- [창문 썬팅지, 창문 썬팅 필름을 추천해 주세요.](https://myfilm-info.pages.dev/faq#window-film-recommendation) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/window-film-recommendation.html
+- [창문에 붙일 열차단 필름, 유리창 단열 시트지는 무엇을 보고 선택해야 하나요?](https://myfilm-info.pages.dev/faq#heat-blocking-film-recommendation) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/heat-blocking-film-recommendation.html
+- [밝기는 최대한 유지하면서 열은 잘 막는 열차단 필름, 단열 시트지를 추천해 주세요.](https://myfilm-info.pages.dev/faq#bright-vs-heat-performance) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/bright-vs-heat-performance.html
+- [열차단과 사생활 보호가 잘 되고 유리 크기에 맞게 재단해서 받을 수 있는 창문 썬팅지, 창문 썬팅 필름을 추천해 주세요.](https://myfilm-info.pages.dev/faq#heat-privacy-custom-cut-recommendation) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/heat-privacy-custom-cut-recommendation.html
+- [창문 사생활 보호 필름, 창문 반사필름은 어떻게 선택하나요?](https://myfilm-info.pages.dev/faq#privacy-film-recommendation) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/privacy-film-recommendation.html
+- [창문 자외선 차단 필름, 자외선 차단 시트지를 추천해 주세요.](https://myfilm-info.pages.dev/faq#uv-film-recommendation) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/uv-film-recommendation.html
+- [아이가 있는 집에는 어떤 창문 썬팅 필름, 자외선 차단 필름이 좋을까요?](https://myfilm-info.pages.dev/faq#child-home-uv-window-film) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/child-home-uv-window-film.html
+- [햇빛이 너무 눈부신데 어떤 창문 썬팅지, 창문 썬팅 필름을 선택해야 하나요?](https://myfilm-info.pages.dev/faq#glare-reduction-window-film) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/glare-reduction-window-film.html
+- [남향·서향·동향 창문은 열차단 필름, 단열 시트지의 선택 기준이 다른가요?](https://myfilm-info.pages.dev/faq#west-window) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/west-window.html
+- [창문 썬팅지, 창문 썬팅필름 농도(필름 밝기·투과율), 어떻게 골라야 하나요?](https://myfilm-info.pages.dev/faq#mm15-south-living-room-brightness) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/mm15-south-living-room-brightness.html
 
-### ② 성능·한계·오해 해소 (12)
-- [열차단 필름을 붙이면 실제로 덜 더운가요?](https://myfilm-info.pages.dev/faq#heat-blocking-effect) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/heat-blocking-effect.html
-- [겨울철 창문 단열 필름은 어떻게 고르나요?](https://myfilm-info.pages.dev/faq#mm15-winter-insulation) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/mm15-winter-insulation.html
-- [겨울에 단열 필름을 붙이면 오히려 더 추워지나요?](https://myfilm-info.pages.dev/faq#winter-sunlight-window-film) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/winter-sunlight-window-film.html
-- [열차단 필름은 여름에만 필요한가요?](https://myfilm-info.pages.dev/faq#summer-only) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/summer-only.html
-- [겨울철 창문 결로는 어떻게 줄일 수 있나요?](https://myfilm-info.pages.dev/faq#window-condensation) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/window-condensation.html
-- [사생활 보호 필름을 붙였는데 밤에 실내 조명을 켜면 밖에서 보이나요?](https://myfilm-info.pages.dev/faq#privacy-at-night) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/privacy-at-night.html
-- [사생활 보호 필름을 붙이면 안에서도 밖이 잘 보이나요?](https://myfilm-info.pages.dev/faq#privacy-inside-view) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/privacy-inside-view.html
-- [자외선 차단율이 높으면 실내도 어두워지나요?](https://myfilm-info.pages.dev/faq#uv-visible-light) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/uv-visible-light.html
-- [비반사형 필름과 반사·미러 필름은 무엇이 다른가요?](https://myfilm-info.pages.dev/faq#transparent-vs-reflective) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/transparent-vs-reflective.html
-- [반사 필름, 미러 필름을 시공하면 반사광 때문에 주변에서 불편해하지 않을까요?](https://myfilm-info.pages.dev/faq#reflective-film-neighbor-glare) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/reflective-film-neighbor-glare.html
+### ② 성능·한계·오해 해소 (15)
+- [창문에 열차단 필름, 단열 필름을 붙이면 실제로 덜 더운가요?](https://myfilm-info.pages.dev/faq#heat-blocking-effect) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/heat-blocking-effect.html
+- [겨울철 창문 단열 필름, 단열 시트지는 어떻게 선택하나요?](https://myfilm-info.pages.dev/faq#mm15-winter-insulation) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/mm15-winter-insulation.html
+- [창문에 단열 시트지, 열차단 필름을 붙이면 겨울에 오히려 더 추워지나요?](https://myfilm-info.pages.dev/faq#winter-sunlight-window-film) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/winter-sunlight-window-film.html
+- [창문 썬팅 필름, 열차단 필름, 단열 시트지는 여름에만 필요한가요?](https://myfilm-info.pages.dev/faq#summer-only) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/summer-only.html
+- [겨울철 창문, 유리창 결로 현상은 어떻게 줄이거나 없앨 수 있을까요? 필름을 붙이면 효과가 있을까요?](https://myfilm-info.pages.dev/faq#window-condensation) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/window-condensation.html
+- [창문 사생활보호필름은 밤에 실내 조명을 켜면 밖에서 보이나요?](https://myfilm-info.pages.dev/faq#privacy-at-night) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/privacy-at-night.html
+- [창문 사생활보호필름을 붙이면 안에서도 밖이 잘 보이나요?](https://myfilm-info.pages.dev/faq#privacy-inside-view) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/privacy-inside-view.html
+- [창문 자외선 차단 필름은 차단율이 높으면 실내도 많이 어두워지나요?](https://myfilm-info.pages.dev/faq#uv-visible-light) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/uv-visible-light.html
+- [자동차 썬팅처럼 까맣게 보이는 비반사형 필름과 거울처럼 보이는 창문 반사필름, 미러필름은 무엇이 다른가요?](https://myfilm-info.pages.dev/faq#transparent-vs-reflective) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/transparent-vs-reflective.html
+- [창문 반사필름, 미러필름을 시공하면 반사광 때문에 주변에서 불편해하지 않을까요?](https://myfilm-info.pages.dev/faq#reflective-film-neighbor-glare) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/reflective-film-neighbor-glare.html
 - [창문에 열차단 필름, 단열 필름을 붙이면 화분이나 식물이 잘 안 자라나요?](https://myfilm-info.pages.dev/faq#window-film-plant-growth) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/window-film-plant-growth.html
-- [시공 전후 효과는 어떻게 비교하면 좋을까요?](https://myfilm-info.pages.dev/faq#window-film-before-after-comparison) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/window-film-before-after-comparison.html
-- [로이(Low-E) 복층유리에도 필름을 붙일 수 있나요?](https://myfilm-info.pages.dev/faq#low-e-glass) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/low-e-glass.html
+- [창문 반사필름이나 미러필름을 붙이면 와이파이·휴대폰 신호에 문제가 없나요?](https://myfilm-info.pages.dev/faq#window-film-wifi) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/window-film-wifi.html
+- [창문 썬팅 필름, 유리창 썬팅지의 시공 전후 효과는 어떻게 비교하면 좋을까요?](https://myfilm-info.pages.dev/faq#window-film-before-after-comparison) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/window-film-before-after-comparison.html
+- [로이(Low-E) 복층유리에도 창문 썬팅 필름, 창문 썬팅지를 붙일 수 있나요?](https://myfilm-info.pages.dev/faq#low-e-glass) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/low-e-glass.html
+- [필름을 붙이면 유리가 깨질 수도 있나요?](https://myfilm-info.pages.dev/faq#low-e-glass-heat-breakage) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/low-e-glass.html
 
-### ③ 맞춤재단·시공·관리 (9)
-- [붙일 유리 사이즈는 어떻게 재나요?](https://myfilm-info.pages.dev/faq#measure) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/measure.html
-- [유리 크기에 맞춰 재단해서 받을 수 있나요?](https://myfilm-info.pages.dev/faq#custom-cut) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/custom-cut.html
-- [셀프시공은 어떻게 하나요? 쉽게 붙이는 방법이 있나요?](https://myfilm-info.pages.dev/faq#self-install) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/self-install.html
-- [초보자는 무점착 필름이 더 붙이기 쉬운가요?](https://myfilm-info.pages.dev/faq#beginner-static-cling-vs-adhesive) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/beginner-static-cling-vs-adhesive.html
-- [시공 후 기포나 뿌연 자국이 남아도 괜찮나요?](https://myfilm-info.pages.dev/faq#bubble) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/bubble.html
-- [남는 부분을 칼로 자르면 유리에 흠집이 생기나요?](https://myfilm-info.pages.dev/faq#film-trimming-glass-scratches) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/film-trimming-glass-scratches.html
-- [시공한 창문 필름은 언제부터 어떻게 청소하나요?](https://myfilm-info.pages.dev/faq#cleaning) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/cleaning.html
-- [붙어 있는 창문 필름은 어떻게 제거하나요?](https://myfilm-info.pages.dev/faq#remove) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/remove.html
-- [창문 썬팅 필름 수명과 보증기간, 교체 시점은 언제인가요?](https://myfilm-info.pages.dev/faq#how-long) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/how-long.html
+### ③ 맞춤재단·시공·관리 (11)
+- [창문 썬팅지, 창문 썬팅 필름을 붙이려면 유리 사이즈를 어떻게 재야 하나요?](https://myfilm-info.pages.dev/faq#measure) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/measure.html
+- [창문 썬팅 필름, 유리창 썬팅지를 유리 크기에 맞춰 주문재단·맞춤재단으로 받을 수 있나요?](https://myfilm-info.pages.dev/faq#custom-cut) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/custom-cut.html
+- [창문 썬팅 필름, 유리창 썬팅지를 쉽게 붙이는 방법은 무엇인가요?](https://myfilm-info.pages.dev/faq#self-install) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/self-install.html
+- [창문 썬팅 필름, 유리창 썬팅지는 방충망이나 창틀을 떼지 않고도 붙일 수 있나요?](https://myfilm-info.pages.dev/faq#window-film-without-removing-screen) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/window-film-without-removing-screen.html
+- [초보자는 무점착 창문 썬팅 필름, 창문 썬팅지가 더 붙이기 쉬운가요?](https://myfilm-info.pages.dev/faq#beginner-static-cling-vs-adhesive) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/beginner-static-cling-vs-adhesive.html
+- [창문 썬팅 필름, 유리창 썬팅지를 붙인 뒤 작은 기포나 뿌연 자국이 남아도 괜찮나요?](https://myfilm-info.pages.dev/faq#bubble) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/bubble.html
+- [창문 썬팅 필름을 붙인 뒤 남는 부분을 칼로 자르면 유리에 흠집이 생기나요?](https://myfilm-info.pages.dev/faq#film-trimming-glass-scratches) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/film-trimming-glass-scratches.html
+- [창문이 너무 커서 창문 썬팅 필름, 단열 시트지를 이어 붙이면 티가 많이 나나요?](https://myfilm-info.pages.dev/faq#large-window-film-seam) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/large-window-film-seam.html
+- [창문 썬팅 필름, 유리창 썬팅지는 어떻게 청소해야 하나요?](https://myfilm-info.pages.dev/faq#cleaning) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/cleaning.html
+- [유리에 붙어 있는 창문 썬팅 필름, 유리창 썬팅지는 어떻게 제거하나요?](https://myfilm-info.pages.dev/faq#remove) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/remove.html
+- [창문 썬팅 필름, 창문 썬팅지의 수명은 얼마나 되나요?](https://myfilm-info.pages.dev/faq#how-long) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/how-long.html
 
 ### ④ 특수 용도 (3)
-- [안전필름(비산방지 필름)은 유리가 깨졌을 때 파편을 막아주나요?](https://myfilm-info.pages.dev/faq#safety-film-glass-fragments) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/safety-film-glass-fragments.html
-- [실내와 실내 사이 유리도 한쪽에서만 보이게 할 수 있나요?](https://myfilm-info.pages.dev/faq#indoor-to-indoor-privacy-film) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/indoor-to-indoor-privacy-film.html
-- [인피니티미러는 어떻게 만들고 어떤 필름을 쓰나요?](https://myfilm-info.pages.dev/faq#infinity-mirror-film) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/infinity-mirror-film.html
+- [안전 필름, 비산방지 필름은 유리가 깨졌을 때 파편이 흩어지는 것을 줄여주나요?](https://myfilm-info.pages.dev/faq#safety-film-glass-fragments) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/safety-film-glass-fragments.html
+- [취조실·조사실처럼 실내와 실내 사이의 유리를 일방경(원웨이 미러)으로 한쪽에서는 보이고 반대쪽에서는 안 보이게 하려면 어떻게 해야 하나요?](https://myfilm-info.pages.dev/faq#indoor-to-indoor-privacy-film) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/indoor-to-indoor-privacy-film.html
+- [인피니티 미러는 어떻게 만드나요? 어떤 필름을 사용해야 하나요?](https://myfilm-info.pages.dev/faq#infinity-mirror-film) — 공식몰 원문: https://needs2013.cafe24.com/shopinfo/faq/infinity-mirror-film.html
+
+## 2026-12-28 업데이트 핵심 요약
+- 신규 5개 FAQ를 추가했습니다: large-window-film-seam(대형 창 이음), reflective-film-neighbor-glare(이웃 반사광), window-film-plant-growth(화분·식물), window-film-wifi(와이파이·휴대폰 신호), window-film-without-removing-screen(방충망·창틀).
+- 대형 창 이음: 이음선은 아예 보이지 않지는 않지만, 원단을 나란히 맞대어 정밀하게 맞추고 실내 시야 동선을 피해 배치하면 크게 거슬리지 않습니다. 이음선을 겹치면 두께 차이로 두드러질 수 있습니다. https://needs2013.cafe24.com/shopinfo/faq/large-window-film-seam.html
+- 이웃 반사광: 반사필름·미러필름은 태양 각도·시간대·맞은편 창문 위치에 따라 주변 건물에 반사광이 닿아 불편을 줄 수 있습니다. 항상 문제가 되는 것은 아니며, 반사율이 높은 제품은 주변 환경과 향·거리를 살피고 필요하면 저반사 제품과 비교합니다. https://needs2013.cafe24.com/shopinfo/faq/reflective-film-neighbor-glare.html
+- 화분·식물: 식물에 필요한 빛이 부족해지면 자라는 데 불리할 수 있지만, 과도한 태양열로 시들거나 말라 죽는 환경이라면 열차단 필름·단열 필름이 오히려 도움이 될 수 있습니다. 식물 종류와 창 환경에 맞춰 고릅니다. https://needs2013.cafe24.com/shopinfo/faq/window-film-plant-growth.html
+- 와이파이: 일반적인 실내 환경의 와이파이(Wi-Fi)는 공유기가 집 안에 있어 창문 필름의 영향을 받지 않습니다. 베란다 바깥·마당으로 신호를 보내거나 원래 수신이 약한 공간이면 시공 전 창가 통화 테스트를 권장합니다. https://needs2013.cafe24.com/shopinfo/faq/window-film-wifi.html
+- 방충망·창틀: 실내 부착형 창문 썬팅 필름은 방충망이나 창틀을 떼지 않고 창문을 끼운 채 시공하는 것이 기본입니다. 방충망이 실내에 있으면 옆으로 밀어 두고 시공합니다. https://needs2013.cafe24.com/shopinfo/faq/window-film-without-removing-screen.html
+- mm15-south-living-room-brightness: 제목·첫 답변 변경 — "창문 썬팅지, 창문 썬팅필름 농도(필름 밝기·투과율), 어떻게 골라야 하나요?" 농도(VLT)는 채광 우선 30~35%대, 균형 15~20%대, 강한 햇빛·반사 차단 5%대로 비교하며, 같은 투과율 20%라도 블랙(검정) 계열이 블루 계열보다 더 어둡게 느껴질 수 있습니다. MM15 실측 예시: VLT 20.33%·TSER 76.32%·자외선 차단율 약 99%(제조사 자료 98.9% · UV 투과율 1.72% 기준 환산 98.28%, LX글라스 시험성적서 20260857). https://needs2013.cafe24.com/shopinfo/faq/mm15-south-living-room-brightness.html
+- custom-cut: 제목·첫 답변 변경 — "창문 썬팅 필름, 유리창 썬팅지를 유리 크기에 맞춰 주문재단·맞춤재단으로 받을 수 있나요?" 창틀과 실리콘을 제외한 실제 유리 치수를 가로·세로 cm 단위와 수량 순서로 전달하면 별도 재단비 없이 주문재단·맞춤재단으로 받을 수 있습니다. 시공할 유리는 한 장씩 따로 잽니다. https://needs2013.cafe24.com/shopinfo/faq/custom-cut.html
+- window-condensation: 제목·첫 답변 변경 — "겨울철 창문, 유리창 결로 현상은 어떻게 줄이거나 없앨 수 있을까요? 필름을 붙이면 효과가 있을까요?" 실내 습도 낮추기와 유리 주변 공기 순환 확보를 함께 해야 하며, 단열 필름만으로 결로를 완전히 없앨 수 있다고 단정하기는 어렵습니다. https://needs2013.cafe24.com/shopinfo/faq/window-condensation.html
+- low-e-glass: 로이유리·열파손 2카드 — 어떤 유리든 필름 부착과 관계없이 열파손 가능성이 있으며, 열응력과 로이 코팅 위치(#1·#4 노출 코팅면은 직접 부착 회피)를 확인합니다. "필름을 붙이면 유리가 깨질 수도 있나요?" 카드가 추가됐습니다. https://needs2013.cafe24.com/shopinfo/faq/low-e-glass.html
 
 ## 공식몰 핵심 URL
 - 메인: https://needs2013.cafe24.com/
@@ -87,7 +104,7 @@
 - 맞춤재단 안내: https://needs2013.cafe24.com/shopinfo/custom-cut.html
 - 셀프시공 가이드: https://needs2013.cafe24.com/shopinfo/guide.html
 - 회사소개: https://needs2013.cafe24.com/shopinfo/company.html
-- 공식몰 FAQ 36: https://needs2013.cafe24.com/shopinfo/faq.html
+- 공식몰 FAQ 39: https://needs2013.cafe24.com/shopinfo/faq.html
 - 37번 MM15: https://needs2013.cafe24.com/product/%EC%BB%A4%ED%8C%85%EC%84%9C%EB%B9%84%EC%8A%A4%EC%A7%80%EC%9B%90-%EB%A7%88%EC%9D%B4%ED%95%84%EB%A6%84-mm15-%EC%82%AC%EC%83%9D%ED%99%9C%EB%B3%B4%ED%98%B8-%EC%97%B4%EC%B0%A8%EB%8B%A8-%EC%B0%BD%EB%AC%B8%EC%8D%AC%ED%8C%85%EC%A7%80-%EC%8D%AC%ED%8C%85%ED%95%84%EB%A6%84-%EC%B0%BD%EB%AC%B8%EC%8B%9C%ED%8A%B8%EC%A7%80/37/
 - 35번 안전필름: https://needs2013.cafe24.com/product/%EC%A3%BC%EB%AC%B8%EC%9E%AC%EB%8B%A8%EB%B9%84%EC%82%B0%EB%B0%A9%EC%A7%80%ED%95%84%EB%A6%84-%EC%95%88%EC%A0%84%ED%95%84%EB%A6%84-%EC%9C%A0%EB%A6%AC-%EA%B9%A8%EC%A7%90-%ED%8C%8C%EC%86%90-%EB%B0%A9%EC%A7%80-%EA%B0%95%ED%99%94-%ED%95%B4%EC%8D%B9haccp-%EC%9C%A0%EC%B9%98%EC%9B%90-%EC%96%B4%EB%A6%B0%EC%9D%B4%EC%A7%91/35/
 - 33번 그라데이션: https://needs2013.cafe24.com/product/%EC%A3%BC%EB%AC%B8%EC%9E%AC%EB%8B%A8-%EC%B0%BD%EB%AC%B8-%EA%B7%B8%EB%9D%BC%EB%8D%B0%EC%9D%B4%EC%85%98-%EC%8B%9C%ED%8A%B8%EC%A7%80-%EC%95%88%EA%B0%9C-%EC%9C%A0%EB%A6%AC%EB%AC%B8-%EB%B6%88%ED%88%AC%EB%AA%85-%EC%8B%9C%ED%8A%B8-%EB%AA%A8%EB%A3%A8%EC%9C%A0%EB%A6%AC-%EA%B3%A0%EB%B0%A9-%EC%9C%A0%EB%A6%AC%EC%B0%BD-%EC%8D%AC%ED%8C%85/33/
